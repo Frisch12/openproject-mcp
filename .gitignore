@@ -1,0 +1,4 @@
+openproject-mcp
+*.exe
+.env
+config.json
